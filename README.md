@@ -101,6 +101,8 @@ python generate_sample.py
 streamlit run app.py
 ```
 
+ターミナルに `Email:` と出たら、何も入力せず Enter を押してください。初回だけ聞かれます。聞かれたままブラウザを開くと、つながりません。
+
 ブラウザで `http://localhost:8501` が開きます。
 
 ## 工夫した点
